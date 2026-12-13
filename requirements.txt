@@ -1,4 +1,4 @@
-Django==5.2.19
+Django==5.2.20
 python-dotenv==1.2.4
 qrcode==8.2
 certifi==2026.10.23
